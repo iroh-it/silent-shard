@@ -1,3 +1,4 @@
+# Root Theory
 Hello, you're probably reading this because... i guess i don't know, let's get into this.
 
 Essentially, this git repository is for a mathematical research into something I like to call Root Theory
