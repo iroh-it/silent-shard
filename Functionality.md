@@ -3,6 +3,7 @@
 [ Aligns text for display ]
 `left(string,int)`
 `right(string,int)`
+
 `display(depth)` *int* or `empty for all`
 [ Display Authors ]
 `tribute()`
